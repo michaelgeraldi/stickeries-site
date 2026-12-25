@@ -1,6 +1,6 @@
-# Stickeries website
+# MemeBar website
 
-Support page and privacy policy for the Stickeries iPhone app. Plain HTML and CSS, with no build step.
+Support page and privacy policy for the MemeBar iPhone app. Plain HTML and CSS, with no build step.
 
 - `index.html`: support page (App Store Connect's Support URL)
 - `privacy.html`: privacy policy (App Store Connect's Privacy Policy URL)
